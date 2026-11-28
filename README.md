@@ -11,3 +11,4 @@ Unity Version: 6000.3.23f1 LTS
 | **Interact / Pick Up** | `E` |
 
 # ProjectFinal
+![Gameplay Screenshot](screenshot.png)
