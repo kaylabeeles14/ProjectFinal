@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 0409863c09a3f67459fc0ca8c367a34c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Source: {instanceID: 0}
+  - BonkSoundEffect: {fileID: 8300000, guid: e66863be2f1d8aa40a7435040e13f46f, type: 3}
+  - sfxGroup: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
